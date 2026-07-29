@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f6f9;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.navbar {
+  background: #2563eb;
+  color: white;
+  padding: 18px 25px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.controls button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.reset-btn {
+  background: #f59e0b;
+}
+
+.reset-btn:hover {
+  background: #d97706;
+}
+
+.refresh-btn {
+  background: #10b981;
+}
+
+.refresh-btn:hover {
+  background: #059669;
+}
+.add-btn{
+  background-color: #059669;
+}
+
+.counter-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.counter-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 18px 22px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.counter-card h3 {
+  width: 120px;
+}
+
+.counter-value {
+  width: 60px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+}
+
+.button-group button {
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.increment-btn {
+  background: #22c55e;
+}
+
+.increment-btn:hover {
+  background: #16a34a;
+}
+
+.decrement-btn {
+  background: #ef4444;
+}
+
+.decrement-btn:hover {
+  background: #dc2626;
+}
+
+.delete-btn {
+  background: #6b7280;
+}
+
+.delete-btn:hover {
+  background: #4b5563;
+}
+
+@media (max-width: 650px) {
+  .counter-card {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .button-group {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .controls {
+    justify-content: center;
+  }
+}
